@@ -1,1 +1,1 @@
-{"name":"رياضيات","short_name":"رياضيات","start_url":".","display":"standalone","background_color":"#141433","theme_color":"#141433","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}
+{"name": "رياضيات", "short_name": "رياضيات", "start_url": ".", "scope": ".", "display": "standalone", "background_color": "#071426", "theme_color": "#071426", "icons": [{"src": "Meta_AI_icon-512_20261227_182439.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}]}
