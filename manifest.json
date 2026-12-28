@@ -1,1 +1,1 @@
-{"name":"رياضيات - اختراع كيان","short_name":"رياضيات كيان","start_url":".","scope":".","display":"standalone","background_color":"#141433","theme_color":"#141433","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png","purpose":"any"}]}
+{"name":"رياضيات - اختراع كيان","short_name":"رياضيات كيان","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#141433","theme_color":"#141433","icons":[{"src":"Meta_AI_icon_20261228_110432.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}
